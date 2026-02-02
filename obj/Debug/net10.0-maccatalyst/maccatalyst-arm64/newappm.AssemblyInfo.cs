@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("newappm")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+934b5a2daefa1743c19c7097af1768511a5c839d")]
 [assembly: System.Reflection.AssemblyProductAttribute("newappm")]
 [assembly: System.Reflection.AssemblyTitleAttribute("newappm")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
