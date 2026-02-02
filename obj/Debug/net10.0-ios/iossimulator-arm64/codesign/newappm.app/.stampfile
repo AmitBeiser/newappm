@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Users/amitbeiser/Apps/newappm/obj/Debug/net10.0-ios/iossimulator-arm64/Entitlements.xcent /Users/amitbeiser/Apps/newappm/bin/Debug/net10.0-ios/iossimulator-arm64/newappm.app
